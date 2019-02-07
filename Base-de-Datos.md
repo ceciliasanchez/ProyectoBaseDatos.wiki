@@ -4,23 +4,16 @@
 ### Paralelo: "A"
 
 # BASE DE DATOS SQL y NoSql
-### Table Detalle Arma y Tabla Agresor
-![CreacionTAblas](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51373603_239497393603563_5859445898488053760_n.png?_nc_cat=109&_nc_ht=scontent.floh1-1.fna&oh=a3489fa9f7ea9e7350b627fa7be572f5&oe=5D009892)
 
-### Tabla Victima
-![CreacionT2](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51902595_1277883302364061_1208148564920762368_n.png?_nc_cat=102&_nc_ht=scontent.floh1-1.fna&oh=3741467909e051c49ba7e7a4d1edd8f7&oe=5CE6B809)
 
-### Tabla  Detalle Muerte
-![creat](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51334915_2258204341114689_6248479152781918208_n.png?_nc_cat=104&_nc_ht=scontent.floh1-1.fna&oh=f9265adc9de5b37ff6715bfcdd9bc4d0&oe=5CE53BDD)
+### MODELO ENTIDAD RELACION
 
-### Tabla Detalle Lugar
-![crea](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51645267_2542007919148190_6232132674757066752_n.png?_nc_cat=106&_nc_ht=scontent.floh1-1.fna&oh=ecdd002ef7d722d66ae0c04f4d50b35e&oe=5CEF4F3B)
+![EB](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51807981_372312633548595_8652856855023845376_n.jpg?_nc_cat=103&_nc_ht=scontent.floh1-1.fna&oh=936730259e7ec2b27763ee6a109822b0&oe=5CB50944)
+### MODELO RELACIONAL
 
-### Tabla Detalle Caso
-![cre4](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51352797_537338243445298_7916490901172518912_n.png?_nc_cat=109&_nc_ht=scontent.floh1-1.fna&oh=38893d8c7ecfc4413f856eb90d9f334e&oe=5CF7E2D2)
+![MODE3](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51604240_418194775586963_2068345018690568192_n.jpg?_nc_cat=109&_nc_ht=scontent.floh1-1.fna&oh=1b95b5932e87a3f38437fce69ade5d09&oe=5CE94F24)
 
-### Tabla Intermedia Agresor Arma
-![c](https://scontent.floh1-1.fna.fbcdn.net/v/t1.15752-9/51352797_537338243445298_7916490901172518912_n.png?_nc_cat=109&_nc_ht=scontent.floh1-1.fna&oh=38893d8c7ecfc4413f856eb90d9f334e&oe=5CF7E2D2)
+
 
 ***
 
